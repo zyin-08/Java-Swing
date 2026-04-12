@@ -1,0 +1,4 @@
+Fran	18	Lugo
+Luis	18	Madrid
+Manolo	18	Lugo
+Arancha	18	Madrid
